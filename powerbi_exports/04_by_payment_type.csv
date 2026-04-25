@@ -1,0 +1,5 @@
+payment_type,total_orders,high_value_count,normal_count,high_value_rate_pct
+credit_card,84896,44928,39968,52.92
+boleto,22362,10942,11420,48.93
+voucher,6123,895,5228,14.62
+debit_card,1653,744,909,45.01

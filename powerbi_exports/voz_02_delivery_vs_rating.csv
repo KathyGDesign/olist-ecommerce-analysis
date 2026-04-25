@@ -1,0 +1,11 @@
+Entrega_a_Tiempo,review_score,count,score_label,pct
+Con retraso,1,4258,1 - Muy malo,46.76
+Con retraso,2,720,2 - Malo,7.91
+Con retraso,3,1010,3 - Regular,11.09
+Con retraso,4,1127,4 - Bueno,12.38
+Con retraso,5,1991,5 - Excelente,21.86
+A tiempo,1,9502,1 - Muy malo,8.64
+A tiempo,2,3362,2 - Malo,3.06
+A tiempo,3,9003,3 - Regular,8.19
+A tiempo,4,21736,4 - Bueno,19.77
+A tiempo,5,66331,5 - Excelente,60.34

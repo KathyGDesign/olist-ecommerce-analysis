@@ -1,0 +1,11 @@
+category,total_reviews,bad_reviews,avg_score,bad_review_rate_pct,rank
+fashion_male_clothing,137,39,3.65,28.47,1
+office_furniture,1808,437,3.57,24.17,2
+fixed_telephony,265,60,3.76,22.64,3
+audio,381,86,3.81,22.57,4
+furniture_bedroom,119,25,3.94,21.01,5
+bed_bath_table,12669,2427,3.9,19.16,6
+others,1709,321,3.94,18.78,7
+home_confort,489,91,3.91,18.61,8
+furniture_decor,9074,1669,3.94,18.39,9
+furniture_living_room,538,94,3.96,17.47,10
